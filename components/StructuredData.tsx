@@ -17,7 +17,8 @@ export default function StructuredData() {
       telephone: "+90 543 631 54 84",
       address: {
         "@type": "PostalAddress",
-        addressLocality: "İstanbul",
+        streetAddress: "Zuhuratbaba Mah. Hüdaverdi Sk. Eken Apartmanı No:31",
+        addressLocality: "Bakırköy",
         addressRegion: "İstanbul",
         addressCountry: "TR",
       },

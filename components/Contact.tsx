@@ -92,7 +92,7 @@ export default function Contact() {
                     <div>
                       <p className="font-semibold text-gray-700">Adres</p>
                       <p className="text-gray-600">
-                        İstanbul / Zeytinburnu
+                        Zuhuratbaba Mah. Hüdaverdi Sk. Eken Apartmanı No:31 Bakırköy/İstanbul
                       </p>
                     </div>
                   </div>

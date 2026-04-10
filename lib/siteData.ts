@@ -136,7 +136,7 @@ export const projects: Project[] = [
   {
     title: "Endüstriyel Tesis – Mekanik Hatlar",
     category: "Endüstriyel",
-    location: "İstanbul / Zeytinburnu",
+    location: "İstanbul / Bakırköy",
     scope: "Endüstriyel borulama, ekipman montajı",
   },
   {
@@ -154,7 +154,7 @@ export const projects: Project[] = [
   {
     title: "Depo/Lojistik – Havalandırma Çözümleri",
     category: "Endüstriyel",
-    location: "İstanbul / Zeytinburnu",
+    location: "İstanbul / Bakırköy",
     scope: "Taze hava, egzoz, otomasyon altyapısı",
   },
   {
@@ -172,7 +172,7 @@ export const projects: Project[] = [
   {
     title: "Fabrika – Yangın Pompa Grubu",
     category: "Endüstriyel",
-    location: "İstanbul / Zeytinburnu",
+    location: "İstanbul / Bakırköy",
     scope: "Pompa grubu, kolektör, devreye alma",
   },
   {
